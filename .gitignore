@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Data files (QUAN TRỌNG - bỏ file nặng)
+*.zip
+training_input/
+training_output/
+public_test_input/
+public_test_output/
+private_test_input/
+private_test_output/
+build_extract/
+test_check/
+
+# PDF files
+*.pdf
+
+# Temporary
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Test outputs
+test_output.zip
+training_out.zip
+

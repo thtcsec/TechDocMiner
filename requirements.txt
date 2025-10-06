@@ -1,0 +1,17 @@
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.5
+tqdm>=4.66
+python-dateutil>=2.9
+regex>=2024.7
+markdownify>=0.12
+
+pymupdf==1.24.9          # nếu cài nổi, ưu tiên dùng
+pdfplumber>=0.11         # fallback text+tables
+camelot-py[cv]>=0.11.0   # (tùy chọn) bảng vector; cần Ghostscript
+tabula-py>=2.9           # (tùy chọn) fallback bảng; cần Java
+opencv-python>=4.10
+Pillow>=10.4
+beautifulsoup4>=4.12
+sentence-transformers>=3.0
+# faiss-cpu>=1.8         # comment nếu Windows cài không nổi
